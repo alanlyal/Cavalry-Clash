@@ -48,11 +48,12 @@ public class DefensePlacement : MonoBehaviour
             return;
         }
         int defCost = defense.name.Contains("Can") ? cannonCost : crossbowCost;
-        if (!coinsSystem.P1SpendCoins(defCost))
+        if (coinsSystem.p1coinAmount <defCost)
         {
             Debug.Log("not enoughs funds");
             return;
         }
+        coinsSystem.P1SpendCoins(defCost);
         currentDefense = Instantiate(defense, defensePlot.position + Vector3.up * 1.5f, Quaternion.identity);
         currentDefense.layer = 2;
         if (PlaceCannon != null)

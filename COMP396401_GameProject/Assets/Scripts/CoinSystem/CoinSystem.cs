@@ -1,12 +1,14 @@
+
 using UnityEngine;
 
 public class CoinSystem : MonoBehaviour
 {
     [Header("Player1 - Coin Balance")]
 
-    [SerializeField] private int p1coinAmount = 0;
+    [SerializeField] public int p1coinAmount = 0;
     [SerializeField] private int p1startingCoins = 7;
     [SerializeField] private TMPro.TMP_Text p1CoinCountTxt;
+
 
 
 
@@ -61,23 +63,23 @@ public class CoinSystem : MonoBehaviour
 
 
     //SPEND ==============================
-    public bool P1SpendCoins(int amount)
+    public void P1SpendCoins(int amount) 
     {
         if (amount <= 0)
         {
-            return false;
+            return;
         }
 
-        if (p1coinAmount < amount)
+        if (p1coinAmount <= 0)
         {
-            return false;
+            return;
         }
 
         p1coinAmount -= amount;
 
         Debug.Log($"Player1 spent {amount} of coins. Total: {p1coinAmount}");
         UpdateCoinCount();
-        return true;
+        return;
     }
 
 
