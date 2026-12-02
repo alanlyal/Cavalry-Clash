@@ -10,6 +10,7 @@ namespace Core.FSM
         [SerializeField] private Transform castle;
         private StateMachine stateMachine;
         public int DamageResit = 1;
+        
         private void Awake()
         {
             castle = GameObject.FindWithTag("Castle").transform;
