@@ -54,21 +54,21 @@ public class DefenseTargeting
         JobHandle dependency = new JobHandle();
         JobHandle SearchJobHandle = enemySearch.Schedule(EnemiestoCalc.Length, dependency);
         SearchJobHandle.Complete();
-
-        if (EnemyToIndex[0] != -1)
-        {
-            EnemyIndexToReturn = EnemiestoCalc[EnemyToIndex[0]].EnemyIndex;
-            EnemiestoCalc.Dispose();
-            NodePosition.Dispose();
-            EnemyToIndex.Dispose();
-            NodeDistance.Dispose();
-            return GameLoopManager.CurrentEnemies[EnemyIndexToReturn];
-        }
+        EnemyIndexToReturn = EnemiestoCalc[EnemyToIndex[0]].EnemyIndex;
         EnemiestoCalc.Dispose();
         NodePosition.Dispose();
         EnemyToIndex.Dispose();
         NodeDistance.Dispose();
-        return null;
+        if (EnemyIndexToReturn == -1)
+        {
+            return null;
+        }
+        if (EnemyIndexToReturn < 0)
+        {
+            return null;
+        }
+        return GameLoopManager.CurrentEnemies[EnemyIndexToReturn];
+        
     }
     struct EnemyData
     {

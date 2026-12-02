@@ -61,23 +61,22 @@ public class CoinSystem : MonoBehaviour
 
 
     //SPEND ==============================
-    public bool P1SpendCoins(int amount)
+    public void P1SpendCoins(int amount)
     {
         if (amount <= 0)
         {
-            return false;
+            return;
         }
 
-        if (p1coinAmount < amount)
+        if (p1coinAmount <= 0)
         {
-            return false;
+            return;
         }
 
         p1coinAmount -= amount;
 
         Debug.Log($"Player1 spent {amount} of coins. Total: {p1coinAmount}");
         UpdateCoinCount();
-        return true;
     }
 
 
@@ -88,7 +87,7 @@ public class CoinSystem : MonoBehaviour
             return;
         }
 
-        if (p2coinAmount < amount)
+        if (p2coinAmount <= 0)
         {
             return;
         }
@@ -104,16 +103,11 @@ public class CoinSystem : MonoBehaviour
 
     public void UpdateCoinCount()
     {
+        p1CoinCountTxt.text = "C: " + p1coinAmount;
         
-        if (p1CoinCountTxt != null)
-        {
-            p1CoinCountTxt.text = "C: " + p1coinAmount;
-        }
+        
 
-        if (p2CoinCountTxt != null)
-        {
-            p2CoinCountTxt.text = "C: " + p2coinAmount;
-        }
+        p2CoinCountTxt.text = "C: " + p2coinAmount;
     }
 
 
