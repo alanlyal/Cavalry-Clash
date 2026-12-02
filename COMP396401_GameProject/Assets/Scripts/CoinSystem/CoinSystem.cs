@@ -5,7 +5,7 @@ public class CoinSystem : MonoBehaviour
 {
     [Header("Player1 - Coin Balance")]
 
-    [SerializeField] public int p1coinAmount = 0;
+    [SerializeField] public int p1coinAmount = 0; // changed to to public so i can use it for the defensePlacement 
     [SerializeField] private int p1startingCoins = 7;
     [SerializeField] private TMPro.TMP_Text p1CoinCountTxt;
 

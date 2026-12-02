@@ -53,7 +53,7 @@ public class DefensePlacement : MonoBehaviour
             Debug.Log("not enoughs funds");
             return;
         }
-        coinsSystem.P1SpendCoins(defCost);
+        coinsSystem.P1SpendCoins(defCost);  // i missed this line so it was added to revert my changes to coinSystem
         currentDefense = Instantiate(defense, defensePlot.position + Vector3.up * 1.5f, Quaternion.identity);
         currentDefense.layer = 2;
         if (PlaceCannon != null)
