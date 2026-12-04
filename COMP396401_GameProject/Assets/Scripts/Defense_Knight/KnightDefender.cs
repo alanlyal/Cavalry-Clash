@@ -5,7 +5,8 @@ using UnityEngine.AI;
 public class KnightDefender : MonoBehaviour
 {
     [SerializeField] private Transform enemyBase;
-  
+
+    [SerializeField] private GameObject p1DespawnZone;
 
 
     private void Start()
@@ -35,5 +36,16 @@ public class KnightDefender : MonoBehaviour
 
     }
 
+    public void OnCollisionEnter(Collision p1DespawnZone)
+    {
+        if (p1DespawnZone.gameObject.CompareTag("P1DespawnZone"))
+        {
+            Debug.Log("P1 Knight Made it to Enemy Base");
 
+            Destroy(gameObject);
+        }
+
+        
+
+    }
 }
