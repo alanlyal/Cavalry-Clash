@@ -21,6 +21,7 @@ namespace Core.FSM
             stateMachine.SetState(invadeState);
         }
         public int NodeIndex;
+
         public void Update()
         {
             stateMachine.Update();

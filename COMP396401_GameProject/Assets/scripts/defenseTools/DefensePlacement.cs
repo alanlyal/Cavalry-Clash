@@ -9,8 +9,14 @@ public class DefensePlacement : MonoBehaviour
     [SerializeField] private Button PlaceCannon;
     [SerializeField] private Button PlaceCrossbow;
     [SerializeField] private CoinSystem coinsSystem;
-    [SerializeField] private int crossbowCost =2;
-    [SerializeField] private int cannonCost = 3;
+    [SerializeField] private int crossbowCost = 5;
+    [SerializeField] private int cannonCost = 7;
+
+
+    //knight placement
+    [SerializeField] private Button PlaceKnight;
+    [SerializeField] private int KnightCost = 3;
+
     private GameObject currentDefense;
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
