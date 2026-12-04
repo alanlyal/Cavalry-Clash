@@ -14,7 +14,7 @@ public class CoinSystem : MonoBehaviour
 
     [Header("Player2 - Coin Balance")]
 
-    [SerializeField] private int p2coinAmount = 0;
+    [SerializeField] public int p2coinAmount = 0;
     [SerializeField] private int p2startingCoins = 7;
     [SerializeField] private TMPro.TMP_Text p2CoinCountTxt;
 

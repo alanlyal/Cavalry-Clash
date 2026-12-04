@@ -8,12 +8,9 @@ public class DefenseUI : MonoBehaviour
 
     [SerializeField] private GameObject CrossBowUI;
     [SerializeField] private GameObject CannonUI;
+    [SerializeField] private GameObject KnightUI;
+
     
-    // Start is called once before the first execution of Update after the MonoBehaviour is created
-    void Start()
-    {
-        
-    }
     public void OpenCrossBowUI()
     {
         CrossBowUI.SetActive(true);
@@ -32,9 +29,21 @@ public class DefenseUI : MonoBehaviour
     {
         CannonUI.SetActive(false);
     }
-    public void CloseBothBuyUI()
+    public void CloseAllBuyUI()
     {
         CannonUI.SetActive(false);
         CrossBowUI.SetActive(false);
+        KnightUI.SetActive(false);
+    }
+
+    public void OpenKnightPlacement()
+    {
+        KnightUI.SetActive(true);
+        CannonUI.SetActive(false);
+        CrossBowUI.SetActive(false);
+    }
+    public void CloseKnightPlacement()
+    {
+        KnightUI.SetActive(false);
     }
 }
