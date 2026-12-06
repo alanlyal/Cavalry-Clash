@@ -270,7 +270,7 @@ GameObject:
   - component: {fileID: 35486929}
   m_Layer: 5
   m_Name: Back_btn
-  m_TagString: Untagged
+  m_TagString: Button1
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -536,7 +536,7 @@ GameObject:
   - component: {fileID: 49719174}
   m_Layer: 5
   m_Name: InvaderPlacement_KnightHorse
-  m_TagString: Untagged
+  m_TagString: Button2
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -1207,7 +1207,7 @@ GameObject:
   - component: {fileID: 104169656}
   - component: {fileID: 104169655}
   m_Layer: 5
-  m_Name: Place
+  m_Name: BottomPlace
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -2739,7 +2739,7 @@ GameObject:
   - component: {fileID: 250875550}
   - component: {fileID: 250875549}
   m_Layer: 5
-  m_Name: Place
+  m_Name: TopPlace
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -6296,7 +6296,7 @@ GameObject:
   - component: {fileID: 640232603}
   m_Layer: 5
   m_Name: HorseKnight_Btn
-  m_TagString: Untagged
+  m_TagString: Button1
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -8622,6 +8622,11 @@ Transform:
   m_CorrespondingSourceObject: {fileID: 4940403726286296400, guid: bf63ec1e1fbac484d83021ef7651798d, type: 3}
   m_PrefabInstance: {fileID: 843736497}
   m_PrefabAsset: {fileID: 0}
+--- !u!1 &857144311 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 2375636923644273714, guid: 957e067d57ed3a445b9cad64f6f06d95, type: 3}
+  m_PrefabInstance: {fileID: 7208448664907976089}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1 &860254077
 GameObject:
   m_ObjectHideFlags: 0
@@ -9781,7 +9786,7 @@ GameObject:
   - component: {fileID: 998371863}
   m_Layer: 5
   m_Name: InvaderPlacement_KnightSoldier
-  m_TagString: Untagged
+  m_TagString: Button2
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -10796,8 +10801,13 @@ MonoBehaviour:
   P2HorseKnightPrefab: {fileID: 6387928467388896282, guid: a1b11eb36cb378c4ba9ff869f1755530, type: 3}
   P2TankPrefab: {fileID: 6206531304725074324, guid: 0da7d486f7264ea4593b2e78d5e398ad, type: 3}
   P2SoliderCost: 3
-  P2HorseKnight: 7
+  P2HorseKnightCost: 7
   P2TankCost: 15
+  SoldierKnightUI: {fileID: 998371861}
+  HorseKnightUI: {fileID: 49719172}
+  TankUI: {fileID: 526820722}
+  topPlot: {fileID: 1436734757}
+  bottomPlot: {fileID: 857144311}
 --- !u!114 &1177463271
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -12140,6 +12150,11 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1420374639}
   m_CullTransparentMesh: 1
+--- !u!1 &1436734757 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 2375636923644273714, guid: 957e067d57ed3a445b9cad64f6f06d95, type: 3}
+  m_PrefabInstance: {fileID: 1952487518}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1 &1438808348
 GameObject:
   m_ObjectHideFlags: 0
@@ -12815,7 +12830,7 @@ GameObject:
   - component: {fileID: 1487417710}
   m_Layer: 5
   m_Name: Knight_Btn
-  m_TagString: Untagged
+  m_TagString: Button1
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -19169,7 +19184,7 @@ GameObject:
   - component: {fileID: 2051514802}
   m_Layer: 5
   m_Name: Tank_Btn
-  m_TagString: Untagged
+  m_TagString: Button1
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0

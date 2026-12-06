@@ -8,6 +8,8 @@ TagManager:
   - Enemy
   - EnemyBase
   - P1DespawnZone
+  - Button1
+  - Button2
   layers:
   - Default
   - TransparentFX

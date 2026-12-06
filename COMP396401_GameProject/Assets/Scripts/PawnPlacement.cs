@@ -1,6 +1,6 @@
+
 using UnityEngine;
-using UnityEngine.InputSystem;
-using UnityEngine.UI;
+
 
 public class PawnPlacement : MonoBehaviour
 {
@@ -17,8 +17,15 @@ public class PawnPlacement : MonoBehaviour
 
     [Header("Pawn Costs")]
     [SerializeField] private int P2SoliderCost = 3;
-    [SerializeField] private int P2HorseKnight = 7;
+    [SerializeField] private int P2HorseKnightCost = 7; // you forgot to add Cost
     [SerializeField] private int P2TankCost = 15;
+
+    [Header("PawnPlacement Panels")] // added this so for the keyboard short cut it uses if the respective panel is open then place what is bought
+    [SerializeField] private GameObject SoldierKnightUI;
+    [SerializeField] private GameObject HorseKnightUI;
+    [SerializeField] private GameObject TankUI;
+    [SerializeField] private GameObject topPlot;
+    [SerializeField] private GameObject bottomPlot;
 
     public void Start()
     {
@@ -34,7 +41,7 @@ public class PawnPlacement : MonoBehaviour
 
     public void PlaceHorseKnight()
     {
-        PlacePawn(P2HorseKnightPrefab, placementPlot, P2HorseKnight);
+        PlacePawn(P2HorseKnightPrefab, placementPlot, P2HorseKnightCost);
     }
 
     public void PlaceTank()
@@ -77,7 +84,51 @@ public class PawnPlacement : MonoBehaviour
         //=============================Spawn Pawn=============================================
 
         Instantiate(pawn, placementPlot.position, Quaternion.identity);
-        Debug.Log("Placed: " + pawn.name);
-
+        Debug.Log("Placed: " + pawn.name);  
+    }
+    // button short cut section using  up arrow and down arrow
+    public void Update()
+    {
+        // UP ARROW TOP PLOT
+        if (Input.GetKeyDown(KeyCode.UpArrow))
+        {
+            Debug.Log($"Soldier:{SoldierKnightUI.activeSelf} Horse:{HorseKnightUI.activeSelf} Tank:{TankUI.activeSelf}");
+            if (SoldierKnightUI.activeSelf)
+            {
+                PlacePawn(P2SoliderPrefab, topPlot.transform, P2SoliderCost);
+                Debug.Log($"top plot placed {P2SoliderPrefab}");
+            }
+            else if (HorseKnightUI.activeSelf)
+            {
+                PlacePawn(P2HorseKnightPrefab, topPlot.transform, P2HorseKnightCost);
+                Debug.Log($"top plot placed {P2HorseKnightPrefab}");
+            }
+            else if (TankUI.activeSelf)
+            {
+               PlacePawn(P2TankPrefab, topPlot.transform, P2TankCost);
+               Debug.Log($"top plot placed {P2TankPrefab}");
+         
+            }
+        }
+        // DOWN ARROW BOTTOMPLOT
+        if (Input.GetKeyDown(KeyCode.DownArrow))
+        {
+             if (SoldierKnightUI.activeSelf)
+            {
+                PlacePawn(P2SoliderPrefab, bottomPlot.transform, P2SoliderCost);
+                Debug.Log($"bottom plot placed {P2SoliderPrefab}");
+            }
+            else if (HorseKnightUI.activeSelf)
+            {
+                PlacePawn(P2HorseKnightPrefab, bottomPlot.transform, P2HorseKnightCost);
+                Debug.Log($"Bottom plot placed {P2HorseKnightPrefab}");
+            }
+            else if (TankUI.activeSelf)
+            {
+               PlacePawn(P2TankPrefab, bottomPlot.transform, P2TankCost);
+              Debug.Log($"bottom plot placed {P2TankPrefab}");
+                
+            }
+        }
     }
 }
