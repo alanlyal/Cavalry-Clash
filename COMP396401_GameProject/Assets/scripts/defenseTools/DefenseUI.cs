@@ -1,5 +1,4 @@
 using UnityEngine;
-using UnityEngine.UI;
 public class DefenseUI : MonoBehaviour
 
 
@@ -15,6 +14,7 @@ public class DefenseUI : MonoBehaviour
     {
         CrossBowUI.SetActive(true);
         CannonUI.SetActive(false);
+        KnightUI.SetActive(false);
     }
     public void CloseCrossBowUI() 
     {
@@ -24,6 +24,7 @@ public class DefenseUI : MonoBehaviour
     {
         CannonUI.SetActive(true);
         CrossBowUI.SetActive(false);
+        KnightUI.SetActive(false);
     }
     public void CloseCanonUI()
     {
