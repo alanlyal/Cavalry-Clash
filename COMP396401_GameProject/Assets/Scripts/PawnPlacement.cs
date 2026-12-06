@@ -91,7 +91,7 @@ public class PawnPlacement : MonoBehaviour
     {
       
         // UP ARROW TOP PLOT
-        if (Input.GetKeyDown(KeyCode.UpArrow) && topPlot != null)
+        if (Input.GetKeyDown(KeyCode.UpArrow) && topPlot != null) // null is for level 3
         {
             if (SoldierKnightUI.activeSelf)
             {
