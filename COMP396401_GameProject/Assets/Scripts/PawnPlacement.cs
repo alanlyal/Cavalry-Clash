@@ -89,10 +89,10 @@ public class PawnPlacement : MonoBehaviour
     // button short cut section using  up arrow and down arrow
     public void Update()
     {
+      
         // UP ARROW TOP PLOT
-        if (Input.GetKeyDown(KeyCode.UpArrow))
+        if (Input.GetKeyDown(KeyCode.UpArrow) && topPlot != null)
         {
-            Debug.Log($"Soldier:{SoldierKnightUI.activeSelf} Horse:{HorseKnightUI.activeSelf} Tank:{TankUI.activeSelf}");
             if (SoldierKnightUI.activeSelf)
             {
                 PlacePawn(P2SoliderPrefab, topPlot.transform, P2SoliderCost);

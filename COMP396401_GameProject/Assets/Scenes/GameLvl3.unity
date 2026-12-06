@@ -7861,7 +7861,7 @@ MonoBehaviour:
   SoldierKnightUI: {fileID: 998371861}
   HorseKnightUI: {fileID: 49719172}
   TankUI: {fileID: 526820722}
-  topPlot: {fileID: 1436734757}
+  topPlot: {fileID: 0}
   bottomPlot: {fileID: 857144311}
 --- !u!114 &1177463271
 MonoBehaviour:
@@ -9096,11 +9096,6 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1420374639}
   m_CullTransparentMesh: 1
---- !u!1 &1436734757 stripped
-GameObject:
-  m_CorrespondingSourceObject: {fileID: 2375636923644273714, guid: 957e067d57ed3a445b9cad64f6f06d95, type: 3}
-  m_PrefabInstance: {fileID: 1952487518}
-  m_PrefabAsset: {fileID: 0}
 --- !u!1 &1438808348
 GameObject:
   m_ObjectHideFlags: 0
@@ -13386,67 +13381,6 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1943205822}
   m_CullTransparentMesh: 1
---- !u!1001 &1952487518
-PrefabInstance:
-  m_ObjectHideFlags: 0
-  serializedVersion: 2
-  m_Modification:
-    serializedVersion: 3
-    m_TransformParent: {fileID: 0}
-    m_Modifications:
-    - target: {fileID: 2375636923644273714, guid: 957e067d57ed3a445b9cad64f6f06d95, type: 3}
-      propertyPath: m_Name
-      value: P2PawnPlacementPlot (1)
-      objectReference: {fileID: 0}
-    - target: {fileID: 2375636923644273714, guid: 957e067d57ed3a445b9cad64f6f06d95, type: 3}
-      propertyPath: m_IsActive
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 3265529960667162692, guid: 957e067d57ed3a445b9cad64f6f06d95, type: 3}
-      propertyPath: m_LocalPosition.x
-      value: -27.14
-      objectReference: {fileID: 0}
-    - target: {fileID: 3265529960667162692, guid: 957e067d57ed3a445b9cad64f6f06d95, type: 3}
-      propertyPath: m_LocalPosition.y
-      value: 4.67
-      objectReference: {fileID: 0}
-    - target: {fileID: 3265529960667162692, guid: 957e067d57ed3a445b9cad64f6f06d95, type: 3}
-      propertyPath: m_LocalPosition.z
-      value: 95.91
-      objectReference: {fileID: 0}
-    - target: {fileID: 3265529960667162692, guid: 957e067d57ed3a445b9cad64f6f06d95, type: 3}
-      propertyPath: m_LocalRotation.w
-      value: 0.87708986
-      objectReference: {fileID: 0}
-    - target: {fileID: 3265529960667162692, guid: 957e067d57ed3a445b9cad64f6f06d95, type: 3}
-      propertyPath: m_LocalRotation.x
-      value: -0
-      objectReference: {fileID: 0}
-    - target: {fileID: 3265529960667162692, guid: 957e067d57ed3a445b9cad64f6f06d95, type: 3}
-      propertyPath: m_LocalRotation.y
-      value: -0.48032632
-      objectReference: {fileID: 0}
-    - target: {fileID: 3265529960667162692, guid: 957e067d57ed3a445b9cad64f6f06d95, type: 3}
-      propertyPath: m_LocalRotation.z
-      value: -0
-      objectReference: {fileID: 0}
-    - target: {fileID: 3265529960667162692, guid: 957e067d57ed3a445b9cad64f6f06d95, type: 3}
-      propertyPath: m_LocalEulerAnglesHint.x
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 3265529960667162692, guid: 957e067d57ed3a445b9cad64f6f06d95, type: 3}
-      propertyPath: m_LocalEulerAnglesHint.y
-      value: -57.413
-      objectReference: {fileID: 0}
-    - target: {fileID: 3265529960667162692, guid: 957e067d57ed3a445b9cad64f6f06d95, type: 3}
-      propertyPath: m_LocalEulerAnglesHint.z
-      value: 0
-      objectReference: {fileID: 0}
-    m_RemovedComponents: []
-    m_RemovedGameObjects: []
-    m_AddedGameObjects: []
-    m_AddedComponents: []
-  m_SourcePrefab: {fileID: 100100000, guid: 957e067d57ed3a445b9cad64f6f06d95, type: 3}
 --- !u!1 &1957536124
 GameObject:
   m_ObjectHideFlags: 0
@@ -15246,7 +15180,6 @@ SceneRoots:
   - {fileID: 1207173817}
   - {fileID: 2887735315521289629}
   - {fileID: 7208448664907976089}
-  - {fileID: 1952487518}
   - {fileID: 1177463272}
   - {fileID: 5692192566005920966}
   - {fileID: 266168827}
