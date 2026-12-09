@@ -302,6 +302,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::KnightDefender
   enemyBase: {fileID: 0}
+  p1DespawnZone: {fileID: 0}
 --- !u!1 &5693417231286755356
 GameObject:
   m_ObjectHideFlags: 0
