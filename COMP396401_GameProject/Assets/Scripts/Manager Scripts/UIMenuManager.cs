@@ -5,8 +5,9 @@ using UnityEngine.SceneManagement;
 public class UIMenuManager : MonoBehaviour
 {
     // changes this to reflect on multiple Levels, etc
-    [SerializeField] private GameObject MainMenuPanel;
     [SerializeField] private GameObject LvSelectorPanel;
+    [SerializeField] private GameObject ControlsPanel;
+
     public void SelectLvEasy()
     {
         Time.timeScale = 1f;
@@ -27,7 +28,30 @@ public class UIMenuManager : MonoBehaviour
     }
     public void OpenLvSelect()
     {
-        MainMenuPanel.SetActive(false);
         LvSelectorPanel.SetActive(true);
+    }
+
+    public void CloseLvSelect()
+    {
+        LvSelectorPanel.SetActive(false);
+    }
+
+    public void OpenControls()
+    {
+        ControlsPanel.SetActive(true);
+    }
+
+    public void CloseControls()
+    {
+        ControlsPanel.SetActive(false);
+    }
+
+    public void Quit()
+    {
+        Application.Quit();
+
+        #if UNITY_EDITOR
+        UnityEditor.EditorApplication.isPlaying = false;
+        #endif
     }
 }

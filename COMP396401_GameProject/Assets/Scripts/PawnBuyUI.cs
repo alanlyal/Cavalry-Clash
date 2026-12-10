@@ -69,7 +69,7 @@ public class PawnPlacement1 : MonoBehaviour
             Debug.Log("numpad 3 / 3 was clicked opening tank UI");
             OpenTankUI();
         }
-        if (Input.GetKeyDown(KeyCode.Escape)) // escape to close all menu
+        if (Input.GetKeyDown(KeyCode.Escape) || Input.GetKeyDown(KeyCode.B)) // escape to close all menu
         {
             Debug.Log("all buy menus closed");
             CloseAllBuyUI();

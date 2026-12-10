@@ -25,7 +25,7 @@ public class DefenseBehavoir : MonoBehaviour
             CurrentDamageMethod.Init(Damage, RPM);
         }
        
-            Delay = 1 / RPM; 
+            Delay = 1f / Mathf.Max(1, RPM); 
     }
 
     // Update is called once per frame

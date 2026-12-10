@@ -76,6 +76,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Pawn_SoldierKnight Variant
       objectReference: {fileID: 0}
+    - target: {fileID: 9152556555096332045, guid: 9f527fe2725da134fafec87965308b91, type: 3}
+      propertyPath: DamageResit
+      value: 14
+      objectReference: {fileID: 0}
     m_RemovedComponents:
     - {fileID: 869209314029134593, guid: 9f527fe2725da134fafec87965308b91, type: 3}
     m_RemovedGameObjects: []

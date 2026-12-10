@@ -20,14 +20,11 @@ public class KnightPlacement : MonoBehaviour
     }
 
     //======= knight button ===========
-    public void PlaceKnight()
+    public void PlaceKnight(int plotIndex)
     {
-        foreach(Transform plot in placementPlots)
-        {
-            PlacePawn(KnightGuardPrefab, plot); //ADJUST PLACEMENT PLOTS SO ITS NOT BOTH PLACED
+        if (plotIndex < 0 || plotIndex >= placementPlots.Length) { return; }
 
-            Debug.Log("Placed Knight");
-        }
+        PlacePawn(KnightGuardPrefab, placementPlots[plotIndex]);
     }
 
     public void PlacePawn(GameObject pawn, Transform placementPlot)

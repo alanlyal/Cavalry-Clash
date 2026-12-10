@@ -3,7 +3,6 @@ using Unity.Collections;
 using Unity.Jobs;
 using UnityEngine;
 
-
 public class DefenseTargeting 
 {
     public enum TargetType

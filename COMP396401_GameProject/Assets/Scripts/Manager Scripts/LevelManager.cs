@@ -11,13 +11,18 @@ public class LevelManager : MonoBehaviour
 
     [Header("Castle")]
     [SerializeField] private GameObject castle;
-    public int castleMaxHealth = 150;
-    public int castleHealth = 100;
+    public int castleMaxHealth = 100;
+    public int castleHealth = 50;
     public Scrollbar castleHealthBar;
+
+    [Header("Castle Upgrade")]
+    [SerializeField] private CoinSystem coinSystem;
+    public int upgradeCost = 20;
 
     [Header("Game Over")]
     public GameObject gameOverPanel;
     public TMP_Text winnerText;
+    [SerializeField] private GameObject [] closePanels;
     private bool gameOver = false;
  
 
@@ -26,6 +31,12 @@ public class LevelManager : MonoBehaviour
     {
         Time.timeScale = 1f;
         gameOverPanel.SetActive(false);
+
+        if (coinSystem == null)
+        {
+            coinSystem = FindAnyObjectByType<CoinSystem>();
+        }
+
         UpdateCastleHealthBar();
     }
 
@@ -85,6 +96,17 @@ public class LevelManager : MonoBehaviour
     {
         gameOver = true;
 
+        if (closePanels != null)
+        {
+            foreach (GameObject panel in closePanels)
+            {
+                if (panel != null)
+                {
+                    panel.SetActive(false);
+                }
+            }
+        }
+
         gameOverPanel.SetActive(true);
         winnerText.text = winner;
 
@@ -113,6 +135,19 @@ public class LevelManager : MonoBehaviour
     public void UpdateCastleHealthBar()
     {
         castleHealthBar.size = (float)castleHealth / castleMaxHealth;
+    }
+
+    public void UpgradeCastleHealth()
+    {
+        if (gameOver || coinSystem == null) return;
+
+        if (coinSystem.p1coinAmount < upgradeCost) return;
+
+        coinSystem.P1SpendCoins(upgradeCost);
+
+        castleHealth = castleMaxHealth;
+        UpdateCastleHealthBar();
+
     }
 
 }
